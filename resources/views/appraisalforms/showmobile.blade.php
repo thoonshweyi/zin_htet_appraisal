@@ -81,7 +81,7 @@
 
            <div class="col-md-12 mb-2">
                 <div class="form-header mb-2" style="position: sticky;">
-                        {{-- <h4 class="text-center">PRO1 Global Company Co.,Ltd</h4> --}}
+                        {{-- <h4 class="text-center">Zin Htet Trading Co.,Ltd</h4> --}}
                         <h5 class="">{{ $appraisalform->assformcat->name }}</h5>
                     <div class="row">
                         <div class="col-sm-6">

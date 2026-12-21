@@ -121,7 +121,7 @@
                                 <div class="card shadow-none m-0">
                                     <div class="card-body p-0 text-center">
                                         <div class="media-body profile-detail text-center">
-                                            <img src="{{ asset('images/PRO-1-Global-Logo.png') }}" alt="profile-bg" class="rounded-top img-fluid mb-4">
+                                            <img src="{{ asset('images/zinhtet.jpeg') }}" alt="profile-bg" class="rounded-top img-fluid mb-4">
 
                                             @if(Auth::user()->employee)
                                                 @if(Auth::user()->employee->image)

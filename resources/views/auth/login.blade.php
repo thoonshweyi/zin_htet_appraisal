@@ -36,8 +36,8 @@
                                     <div class="alert alert-success rounded-0">{{ session("success") }}</div>
                                  @endif
                                  <div class="text-center">
-                                    <img src="{{ asset('/images/appraisal_girl.png') }}" alt="appraisal_girl"  class="mx-auto" width="80px">
-                                    <h1>HR Apprasial</h1>
+                                    <img src="{{ asset('/images/app_icon.png') }}" alt="appraisal_girl"  class="mx-auto" width="80px">
+                                    <h1>Zin Htet Apprasial</h1>
                                  </div>
                                  <h4 class="my-4">Login</h4>
                                  <form action="{{ route('login') }}" method="POST">

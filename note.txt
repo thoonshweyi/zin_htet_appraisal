@@ -1,0 +1,30 @@
+=> Project Repo ခွဲထုတ်ရန်
+=> Database ခွဲထုတ်ရန်
+
+=> Table Dataရှင်းပေးရန်
+    employees
+    divisions
+    departments
+    agile_departments
+    sub_departments
+    sections
+    positions
+    sub_sections
+
+    
+    ass_form_cats
+    criterias
+    attach_form_types
+    rankables
+    employee_attach_form_types
+
+    appraisal_cycles
+    peer_to_peers
+    appraisal_forms
+    appraisal_form_assessee_users
+    form_results
+    password_encodes
+
+
+    user_sessions
+    notifications

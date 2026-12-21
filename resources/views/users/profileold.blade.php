@@ -8,7 +8,7 @@
                <div class="card car-transparent">
                   <div class="card-body p-0">
                      <div class="profile-image position-relative" style="display: flex; justify-content: center;">
-                        <img src="{{ asset('images/PRO-1-Global-Logo.png') }}" class="img-fluid center rounded w-50" alt="profile-image">
+                        <img src="{{ asset('images/zinhtet.jpeg') }}" class="img-fluid center rounded w-50" alt="profile-image">
                      </div>
                   </div>
                </div>

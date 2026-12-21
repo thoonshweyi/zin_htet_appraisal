@@ -10,7 +10,7 @@
                 <div class="card border-0 rounded-0 shadow position-relative">
                     <button type="button" id="uploadbtn" class="btn btn-primary btn-sm text-sm rounded-0">Upload</button>
                         <div class="profile-cover">
-                            <img src="{{ asset('images/PRO-1-Global-Logo.png') }}" class="img-fluid center w-100" alt="profile-image">
+                            <img src="{{ asset('images/zinhtet.jpeg') }}" class="img-fluid center w-100" alt="profile-image">
                         </div>
 
                         <div class="card-body position-relative">

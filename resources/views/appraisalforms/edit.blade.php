@@ -129,7 +129,7 @@
                                             <tr class="header-row">
                                                 <td colspan="11">
                                                     {{-- <span style="" class="print-date">Print Date: {{ Carbon\Carbon::now()->format('d-M-Y') }}</span> --}}
-                                                    <h4 class="company-title">PRO1 Global Company Co.,Ltd</h4>
+                                                    <h4 class="company-title">Zin Htet Trading Co.,Ltd</h4>
                                                     <strong class="form-title">Assessment Form: {{ $appraisalform->assformcat->name }}</strong>
                                                 </td>
                                             </tr>
