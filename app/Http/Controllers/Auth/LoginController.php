@@ -58,7 +58,8 @@ class LoginController extends Controller
         $case_1 = preg_match($pattern_1, $login_value);
         $pattern_2 = filter_var($login_value, FILTER_VALIDATE_EMAIL);
         $case_2 = $pattern_2 ? 1 : 0;
-        $pattern_3 = '/^\d{3}(-\d{6})?$/';
+        // $pattern_3 = '/^\d{3}(-\d{6})?$/';
+        $pattern_3 = '/^\d{6}$/';
         $case_3 = preg_match($pattern_3, $login_value);
         if ($case_3 === 1) {
             $user = User::where(['employee_id'=> $login_value])->whereNull("email")->first();

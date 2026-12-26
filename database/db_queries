@@ -1,0 +1,19 @@
+INSERT INTO branches (
+    branch_id,
+    branch_code,
+    branch_name,
+    branch_short_name,
+    branch_address,
+    branch_phone_no,
+    branch_active,
+    created_at
+)
+VALUES
+    (1, 'HO',  'Head Office',     'Head Office',     NULL, NULL, true, NOW()),
+    (2, 'KSE', 'Kyaukse',         'Kyaukse',         NULL, NULL, true, NOW()),
+    (3, 'MGD', 'Mingalardon',     'Mingalardon',     NULL, NULL, true, NOW()),
+    (4, 'MKL', 'Myaing Kalay',    'Myaing Kalay',    NULL, NULL, true, NOW()),
+    (5, 'PNY', 'Pyin Nyaung',     'Pyin Nyaung',     NULL, NULL, true, NOW()),
+    (6, 'SBG', 'SawBwarGyiGone',  'SawBwarGyiGone',  NULL, NULL, true, NOW()),
+    (7, 'SPT', 'ShwePyiThar',     'ShwePyiThar',     NULL, NULL, true, NOW()),
+    (8, 'YWM', 'Ywarma',          'Ywarma',          NULL, NULL, true, NOW());
